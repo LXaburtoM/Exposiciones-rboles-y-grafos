@@ -1,0 +1,11 @@
+C:\Users\Luis Xavier Mantilla\Desktop\clase de c#\clase de hoy\Tarea de cola\Tarea de cola\bin\Debug\Tarea de cola.exe.config
+C:\Users\Luis Xavier Mantilla\Desktop\clase de c#\clase de hoy\Tarea de cola\Tarea de cola\bin\Debug\Tarea de cola.exe
+C:\Users\Luis Xavier Mantilla\Desktop\clase de c#\clase de hoy\Tarea de cola\Tarea de cola\bin\Debug\Tarea de cola.pdb
+C:\Users\Luis Xavier Mantilla\Desktop\clase de c#\clase de hoy\Tarea de cola\Tarea de cola\obj\Debug\Tarea de cola.csproj.AssemblyReference.cache
+C:\Users\Luis Xavier Mantilla\Desktop\clase de c#\clase de hoy\Tarea de cola\Tarea de cola\obj\Debug\Tarea_de_cola.Form1.resources
+C:\Users\Luis Xavier Mantilla\Desktop\clase de c#\clase de hoy\Tarea de cola\Tarea de cola\obj\Debug\Tarea_de_cola.Properties.Resources.resources
+C:\Users\Luis Xavier Mantilla\Desktop\clase de c#\clase de hoy\Tarea de cola\Tarea de cola\obj\Debug\Tarea de cola.csproj.GenerateResource.cache
+C:\Users\Luis Xavier Mantilla\Desktop\clase de c#\clase de hoy\Tarea de cola\Tarea de cola\obj\Debug\Tarea de cola.csproj.CoreCompileInputs.cache
+C:\Users\Luis Xavier Mantilla\Desktop\clase de c#\clase de hoy\Tarea de cola\Tarea de cola\obj\Debug\Tarea de cola.exe
+C:\Users\Luis Xavier Mantilla\Desktop\clase de c#\clase de hoy\Tarea de cola\Tarea de cola\obj\Debug\Tarea de cola.pdb
+C:\Users\Luis Xavier Mantilla\Desktop\clase de c#\clase de hoy\Tarea de cola\Tarea de cola\obj\Debug\Tarea de cola.exe.config
